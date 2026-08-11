@@ -1,8 +1,6 @@
-public  class {
+public  class main {
 
 public static void main (string[]args){
-
-
 system.out.println("sai gowtham");
 }
 } 
